@@ -60,19 +60,23 @@ GitNanny/
 ## NuGet packages
 
 ```xml
-<PackageReference Include="LibGit2Sharp" Version="*" />
-<PackageReference Include="MimeKit" Version="*" />
-<PackageReference Include="Microsoft.Graph" Version="*" />
-<PackageReference Include="Azure.Identity" Version="*" />
-<PackageReference Include="System.CommandLine" Version="2.0.0-beta*" />
-<PackageReference Include="Microsoft.Extensions.Configuration" Version="*" />
-<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="*" />
-<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="*" />
-<PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="*" />
-</PackageReference Include="System.Text.Json" Version="*" />
+<PackageReference Include="LibGit2Sharp" Version="x.y.z" />
+<PackageReference Include="MimeKit" Version="x.y.z" />
+<PackageReference Include="Microsoft.Graph" Version="x.y.z" />
+<PackageReference Include="Azure.Identity" Version="x.y.z" />
+<PackageReference Include="System.CommandLine" Version="x.y.z" />
+<PackageReference Include="Microsoft.Extensions.Configuration" Version="x.y.z" />
+<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="x.y.z" />
+<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="x.y.z" />
+<PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="x.y.z" />
+<PackageReference Include="System.Text.Json" Version="x.y.z" />
 ```
 
-Use the latest stable version for each unless noted.
+**Pin every package to an exact stable version.** No `*` and no ranges such as `4.*`: a floating version
+takes each new release at build time, with no pull request, waiting period or review (#20). Packages whose
+major version follows .NET's (`Microsoft.Extensions.*`, `System.*`) stay on the major that matches the
+target framework. Dependabot proposes updates, after its 7-day waiting period, as pull requests that CI
+tests first.
 
 ---
 
