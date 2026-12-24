@@ -59,18 +59,18 @@ GitNanny/
 
 ## NuGet packages
 
-```xml
-<PackageReference Include="LibGit2Sharp" Version="x.y.z" />
-<PackageReference Include="MimeKit" Version="x.y.z" />
-<PackageReference Include="Microsoft.Graph" Version="x.y.z" />
-<PackageReference Include="Azure.Identity" Version="x.y.z" />
-<PackageReference Include="System.CommandLine" Version="x.y.z" />
-<PackageReference Include="Microsoft.Extensions.Configuration" Version="x.y.z" />
-<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="x.y.z" />
-<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="x.y.z" />
-<PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="x.y.z" />
-<PackageReference Include="System.Text.Json" Version="x.y.z" />
-```
+- LibGit2Sharp
+- MimeKit
+- Microsoft.Graph
+- Azure.Identity
+- System.CommandLine
+- Microsoft.Extensions.Configuration
+- Microsoft.Extensions.Configuration.Json
+- Microsoft.Extensions.Configuration.EnvironmentVariables
+- Microsoft.Extensions.FileSystemGlobbing
+- System.Text.Json
+
+The versions in use are the ones in the `.csproj` files.
 
 **Pin every package to an exact stable version.** No `*` and no ranges such as `4.*`: a floating version
 takes each new release at build time, with no pull request, waiting period or review (#20). Packages whose
