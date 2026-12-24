@@ -59,20 +59,24 @@ GitNanny/
 
 ## NuGet packages
 
-```xml
-<PackageReference Include="LibGit2Sharp" Version="*" />
-<PackageReference Include="MimeKit" Version="*" />
-<PackageReference Include="Microsoft.Graph" Version="*" />
-<PackageReference Include="Azure.Identity" Version="*" />
-<PackageReference Include="System.CommandLine" Version="2.0.0-beta*" />
-<PackageReference Include="Microsoft.Extensions.Configuration" Version="*" />
-<PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="*" />
-<PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="*" />
-<PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="*" />
-</PackageReference Include="System.Text.Json" Version="*" />
-```
+- LibGit2Sharp
+- MimeKit
+- Microsoft.Graph
+- Azure.Identity
+- System.CommandLine
+- Microsoft.Extensions.Configuration
+- Microsoft.Extensions.Configuration.Json
+- Microsoft.Extensions.Configuration.EnvironmentVariables
+- Microsoft.Extensions.FileSystemGlobbing
+- System.Text.Json
 
-Use the latest stable version for each unless noted.
+The versions in use are the ones in the `.csproj` files.
+
+**Pin every package to an exact stable version.** No `*` and no ranges such as `4.*`: a floating version
+takes each new release at build time, with no pull request, waiting period or review (#20). Packages whose
+major version follows .NET's (`Microsoft.Extensions.*`, `System.*`) stay on the major that matches the
+target framework. Dependabot proposes updates, after its 7-day waiting period, as pull requests that CI
+tests first.
 
 ---
 

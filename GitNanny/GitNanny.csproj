@@ -10,19 +10,19 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="LibGit2Sharp" Version="*" />
+    <PackageReference Include="LibGit2Sharp" Version="0.32.0" />
     <!-- Lifts the vulnerable 10.0.0 that MimeKit pulls in transitively (GHSA-846f-f764-76mx). -->
     <PackageReference Include="System.Security.Cryptography.Pkcs" Version="10.0.16" />
-    <PackageReference Include="MimeKit" Version="*" />
-    <PackageReference Include="Microsoft.Graph" Version="*" />
-    <PackageReference Include="Azure.Identity" Version="*" />
+    <PackageReference Include="MimeKit" Version="5.1.1" />
+    <PackageReference Include="Microsoft.Graph" Version="6.12.0" />
+    <PackageReference Include="Azure.Identity" Version="1.21.0" />
     <PackageReference Include="System.CommandLine" Version="2.0.16" />
-    <PackageReference Include="Microsoft.Extensions.Configuration" Version="*" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="*" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="*" />
-    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="*" />
-    <PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="*" />
-    <PackageReference Include="Markdig" Version="*" />
+    <PackageReference Include="Microsoft.Extensions.Configuration" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Binder" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.EnvironmentVariables" Version="10.0.16" />
+    <PackageReference Include="Microsoft.Extensions.FileSystemGlobbing" Version="10.0.16" />
+    <PackageReference Include="Markdig" Version="1.6.0" />
   </ItemGroup>
 
   <ItemGroup>
